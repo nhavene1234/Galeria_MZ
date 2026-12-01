@@ -1,0 +1,15 @@
+{
+  "titulo": "Por do Sol em Maputo",
+  "descricao": "Pintura a oleo",
+  "historia": "Inspirada na Marginal ao fim da tarde",
+  "preco": 15000,
+  "moeda": "MZN",
+  "larguraCm": 60,
+  "alturaCm": 40,
+  "pesoKg": 2.5,
+  "materiais": "Tela e tinta a oleo",
+  "tecnica": "Oleo sobre tela",
+  "anoCriacao": 2025,
+  "quantidadeDisponivel": 3,
+  "categoriaId": 1
+}
